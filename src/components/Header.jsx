@@ -16,16 +16,29 @@ export default function Header() {
   return (
     <header className="fixed inset-x-0 top-0 z-50 border-b border-slate-200 bg-white/95 backdrop-blur-sm">
       <Analytics />
-      <nav className="mx-auto flex max-w-6xl items-center justify-between px-5 py-4" aria-label={t('nav.label')}>
-        <a href="#home" className="text-lg font-semibold tracking-tight text-slate-900" onClick={() => setMenuOpen(false)}>
+      <nav
+        className="mx-auto flex max-w-6xl items-center justify-between px-5 py-4"
+        aria-label={t('nav.label')}
+      >
+        <a
+          href="#home"
+          className="text-lg font-semibold tracking-tight text-slate-900"
+          onClick={() => setMenuOpen(false)}
+        >
           {t('site.name')}
         </a>
 
         <div className="flex items-center gap-5">
-          <ul className={`${menuOpen ? 'absolute inset-x-0 top-full flex flex-col border-b border-slate-200 bg-white px-5 py-3 shadow-sm' : 'hidden'} md:static md:flex md:flex-row md:items-center md:gap-7 md:border-0 md:bg-transparent md:p-0 md:shadow-none`}>
+          <ul
+            className={`${menuOpen ? 'absolute inset-x-0 top-full flex flex-col border-b border-slate-200 bg-white px-5 py-3 shadow-sm' : 'hidden'} md:static md:flex md:flex-row md:items-center md:gap-7 md:border-0 md:bg-transparent md:p-0 md:shadow-none`}
+          >
             {links.map((link) => (
               <li key={link.href}>
-                <a className="block py-2 text-sm font-medium text-slate-600 transition hover:text-slate-950 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700 md:py-0" href={link.href} onClick={() => setMenuOpen(false)}>
+                <a
+                  className="block py-2 text-sm font-medium text-slate-600 transition hover:text-slate-950 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700 md:py-0"
+                  href={link.href}
+                  onClick={() => setMenuOpen(false)}
+                >
                   {link.label}
                 </a>
               </li>

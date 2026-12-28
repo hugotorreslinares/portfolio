@@ -1,39 +1,39 @@
 {
-    "site": {
-      "name": "Hugo Torres",
-      "seo": {
-        "description": "Ingeniero frontend senior con más de 13 años de experiencia creando aplicaciones web con React, Vue, Angular y TypeScript."
-      },
-      "hero": {
-        "eyebrow": "",
-        "title": "Hugo Torres | Ingeniero frontend senior",
-        "subtitle": "Ingeniero frontend senior",
-        "description": "Desarrollo aplicaciones web escalables y de alto rendimiento utilizando tecnologías frontend modernas y herramientas de desarrollo potenciadas por inteligencia artificial. Con experiencia en React, Vue, Angular y TypeScript, me enfoco en crear soluciones mantenibles, optimizar los flujos de desarrollo y ofrecer experiencias de usuario excepcionales.",
-        "experienceLink": "Ver experiencia",
-        "contactLink": "Contactarme",
-        "imageAlt": "Hugo Torres"
-      },
-      "projects": {
-        "title": "Proyectos",
-        "visit": "Visitar"
-      },
-      "language": "Elegir idioma",
-      "contact": {
-        "title": "Contacto",
-        "description": "Para oportunidades y consultas profesionales, escríbeme o conéctate conmigo en LinkedIn.",
-        "email": "Escribir a Hugo"
-      }
+  "site": {
+    "name": "Hugo Torres",
+    "seo": {
+      "description": "Ingeniero frontend senior con más de 13 años de experiencia creando aplicaciones web con React, Vue, Angular y TypeScript."
     },
-    "nav": {
-      "home": "Inicio",
-      "experience": "Experiencia",
-      "skills": "Tecnologías",
-      "contact": "Contacto",
-      "label": "Navegación principal",
-      "openMenu": "Abrir menú",
-      "closeMenu": "Cerrar menú"
+    "hero": {
+      "eyebrow": "",
+      "title": "Hugo Torres | Ingeniero frontend senior",
+      "subtitle": "Ingeniero frontend senior",
+      "description": "Desarrollo aplicaciones web escalables y de alto rendimiento utilizando tecnologías frontend modernas y herramientas de desarrollo potenciadas por inteligencia artificial. Con experiencia en React, Vue, Angular y TypeScript, me enfoco en crear soluciones mantenibles, optimizar los flujos de desarrollo y ofrecer experiencias de usuario excepcionales.",
+      "experienceLink": "Ver experiencia",
+      "contactLink": "Contactarme",
+      "imageAlt": "Hugo Torres"
     },
-      "experience": {
+    "projects": {
+      "title": "Proyectos",
+      "visit": "Visitar"
+    },
+    "language": "Elegir idioma",
+    "contact": {
+      "title": "Contacto",
+      "description": "Para oportunidades y consultas profesionales, escríbeme o conéctate conmigo en LinkedIn.",
+      "email": "Escribir a Hugo"
+    }
+  },
+  "nav": {
+    "home": "Inicio",
+    "experience": "Experiencia",
+    "skills": "Tecnologías",
+    "contact": "Contacto",
+    "label": "Navegación principal",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú"
+  },
+  "experience": {
     "title": "Experiencia profesional",
     "technologies": "Tecnologías seleccionadas",
     "roles": {
@@ -87,4 +87,4 @@
       "proactivity": "Proactividad"
     }
   }
-  }
+}

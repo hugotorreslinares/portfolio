@@ -7,7 +7,6 @@ Currently, two official plugins are available:
 - [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
 - [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-
 ## Ejecutar el proyecto con Docker
 
 Este proyecto está configurado para ser ejecutado en un contenedor Docker. Sigue estos pasos para construir y ejecutar la aplicación usando Docker:
@@ -19,21 +18,26 @@ Este proyecto está configurado para ser ejecutado en un contenedor Docker. Sigu
 ### Pasos para ejecutar
 
 1. Clona el repositorio:
+
    ```
    git clone https://github.com/tu-usuario/tu-repositorio.git
    cd tu-repositorio
    ```
 
 2. Construye la imagen Docker:
+
    ```
    docker build -t hugo-portfolio .
    ```
+
    Este comando construirá una imagen Docker basada en el Dockerfile en el directorio actual y la etiquetará como `hugo-portfolio`.
 
 3. Ejecuta el contenedor:
+
    ```
    docker run -p 80:80 hugo-portfolio
    ```
+
    Este comando iniciará un contenedor basado en la imagen `hugo-portfolio` y mapeará el puerto 80 del contenedor al puerto 80 de tu máquina host.
 
 4. Accede a la aplicación:

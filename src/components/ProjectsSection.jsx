@@ -9,7 +9,8 @@ gsap.registerPlugin(ScrollTrigger)
 
 const HOVER_IMAGE_CLASSES = {
   fade: 'opacity-0 transition duration-300 group-hover:opacity-100',
-  slide: 'translate-x-full transition-transform duration-500 ease-out motion-reduce:transition-none group-hover:translate-x-0',
+  slide:
+    'translate-x-full transition-transform duration-500 ease-out motion-reduce:transition-none group-hover:translate-x-0',
 }
 
 export default function ProjectsSection({ variant = 'fade' }) {
@@ -40,7 +41,11 @@ export default function ProjectsSection({ variant = 'fade' }) {
   }, [])
 
   return (
-    <section id="projects" ref={scopeRef} className="relative scroll-mt-24 overflow-hidden bg-white px-5 py-16 md:py-20">
+    <section
+      id="projects"
+      ref={scopeRef}
+      className="relative scroll-mt-24 overflow-hidden bg-white px-5 py-16 md:py-20"
+    >
       {fillEnabled && (
         <div
           aria-hidden="true"
@@ -70,27 +75,31 @@ export default function ProjectsSection({ variant = 'fade' }) {
               onFocus={() => openFill(project.color)}
               onBlur={closeFill}
             >
-            <a
-              href={project.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="group relative block h-full overflow-hidden  border border-slate-200 bg-white p-6 transition duration-300 hover:-translate-y-1  hover:shadow-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700"
-            >
-              {project.image && (
-                <div
-                  aria-hidden="true"
-                  className={`absolute inset-0 bg-right bg-no-repeat bg-[length:20%_auto] ${HOVER_IMAGE_CLASSES[variant]}`}
-                  style={{
-                    backgroundImage: `linear-gradient(rgb(255 255 255 / 0.85), rgb(255 255 255 / 0.85)), url('${project.image}')`,
-                  }}
-                />
-              )}
-              <h3 className="relative text-lg font-semibold text-slate-900 group-hover:text-blue-800">{project.name}</h3>
-              <p className="relative mt-1 text-sm text-slate-500">{project.description[lang] ?? project.description.en}</p>
-              <span className="relative mt-6 inline-block text-sm font-semibold text-blue-800">
-                {t('site.projects.visit')} ↗
-              </span>
-            </a>
+              <a
+                href={project.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group relative block h-full overflow-hidden  border border-slate-200 bg-white p-6 transition duration-300 hover:-translate-y-1  hover:shadow-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700"
+              >
+                {project.image && (
+                  <div
+                    aria-hidden="true"
+                    className={`absolute inset-0 bg-right bg-no-repeat bg-[length:20%_auto] ${HOVER_IMAGE_CLASSES[variant]}`}
+                    style={{
+                      backgroundImage: `linear-gradient(rgb(255 255 255 / 0.85), rgb(255 255 255 / 0.85)), url('${project.image}')`,
+                    }}
+                  />
+                )}
+                <h3 className="relative text-lg font-semibold text-slate-900 group-hover:text-blue-800">
+                  {project.name}
+                </h3>
+                <p className="relative mt-1 text-sm text-slate-500">
+                  {project.description[lang] ?? project.description.en}
+                </p>
+                <span className="relative mt-6 inline-block text-sm font-semibold text-blue-800">
+                  {t('site.projects.visit')} ↗
+                </span>
+              </a>
             </div>
           ))}
         </div>

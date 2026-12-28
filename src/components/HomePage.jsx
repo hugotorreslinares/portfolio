@@ -8,9 +8,7 @@ const ExperienceSection = lazy(() => import('./ExperienceSection'))
 
 // Loading component
 const SectionLoading = () => (
-    <div className="mx-auto max-w-6xl px-5 py-12 text-sm text-slate-500">
-      Loading experience…
-  </div>
+  <div className="mx-auto max-w-6xl px-5 py-12 text-sm text-slate-500">Loading experience…</div>
 )
 
 export default function HomePage() {
@@ -21,7 +19,7 @@ export default function HomePage() {
       <Suspense fallback={<SectionLoading />}>
         <ExperienceSection />
       </Suspense>
-      
+
       {/* target for header #skills link */}
       <section id="skills" className="scroll-mt-24">
         <SkillsSection />

@@ -1,39 +1,39 @@
 {
-    "site": {
-      "name": "Hugo Torres",
-      "seo": {
-        "description": "Senior frontend engineer with 13+ years of experience building web applications with React, Vue, Angular, and TypeScript."
-      },
-      "hero": {
-        "eyebrow": "13+ years of experience",
-        "title": "Hugo Torres | Senior Frontend Engineer",
-        "subtitle": "Senior Frontend Engineer",
-        "description": "I build scalable, high-performance web applications with modern frontend technologies and AI-powered development tools. With expertise in React, Vue, Angular, and TypeScript, I focus on building maintainable solutions, optimizing development workflows, and delivering exceptional user experiences.",
-        "experienceLink": "View experience",
-        "contactLink": "Get in touch",
-        "imageAlt": "Hugo Torres"
-      },
-      "projects": {
-        "title": "Projects",
-        "visit": "Visit"
-      },
-      "language": "Choose language",
-      "contact": {
-        "title": "Get in touch",
-        "description": "For opportunities and professional inquiries, email me or connect on LinkedIn.",
-        "email": "Email Hugo"
-      }
+  "site": {
+    "name": "Hugo Torres",
+    "seo": {
+      "description": "Senior frontend engineer with 13+ years of experience building web applications with React, Vue, Angular, and TypeScript."
     },
-    "nav": {
-      "home": "Home",
-      "experience": "Experience",
-      "skills": "Skills",
-      "contact": "Contact",
-      "label": "Main navigation",
-      "openMenu": "Open menu",
-      "closeMenu": "Close menu"
+    "hero": {
+      "eyebrow": "13+ years of experience",
+      "title": "Hugo Torres | Senior Frontend Engineer",
+      "subtitle": "Senior Frontend Engineer",
+      "description": "I build scalable, high-performance web applications with modern frontend technologies and AI-powered development tools. With expertise in React, Vue, Angular, and TypeScript, I focus on building maintainable solutions, optimizing development workflows, and delivering exceptional user experiences.",
+      "experienceLink": "View experience",
+      "contactLink": "Get in touch",
+      "imageAlt": "Hugo Torres"
     },
-      "experience": {
+    "projects": {
+      "title": "Projects",
+      "visit": "Visit"
+    },
+    "language": "Choose language",
+    "contact": {
+      "title": "Get in touch",
+      "description": "For opportunities and professional inquiries, email me or connect on LinkedIn.",
+      "email": "Email Hugo"
+    }
+  },
+  "nav": {
+    "home": "Home",
+    "experience": "Experience",
+    "skills": "Skills",
+    "contact": "Contact",
+    "label": "Main navigation",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "experience": {
     "title": "Professional experience",
     "technologies": "Selected technologies",
     "roles": {
@@ -87,4 +87,4 @@
       "proactivity": "Proactivity"
     }
   }
-  }
+}
