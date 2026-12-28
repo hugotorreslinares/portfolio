@@ -13,7 +13,8 @@ export default function HeroV2() {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
 
     const ctx = gsap.context(() => {
-      gsap.timeline({ defaults: { ease: 'power3.out', duration: 0.8 } })
+      gsap
+        .timeline({ defaults: { ease: 'power3.out', duration: 0.8 } })
         .from('[data-hero="text"] > *', { y: 24, opacity: 0, stagger: 0.12 })
         .from('[data-hero="image"]', { x: 40, opacity: 0, duration: 1 }, '-=0.6')
     }, scopeRef)
@@ -34,8 +35,12 @@ export default function HeroV2() {
           <h1 className="text-4xl font-semibold leading-tight tracking-tight text-white sm:text-5xl">
             {t('site.name')}
           </h1>
-          <p className="mt-5 max-w-xl text-lg leading-8 text-slate-300">{t('site.hero.subtitle')}</p>
-          <p className="mt-4 max-w-xl text-base leading-7 text-slate-300">{t('site.hero.description')}</p>
+          <p className="mt-5 max-w-xl text-lg leading-8 text-slate-300">
+            {t('site.hero.subtitle')}
+          </p>
+          <p className="mt-4 max-w-xl text-base leading-7 text-slate-300">
+            {t('site.hero.description')}
+          </p>
           <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
             <a
               href="#experience"

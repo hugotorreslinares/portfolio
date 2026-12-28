@@ -1,7 +1,5 @@
 const Greet = () => {
-    return (
-      <div>Greet</div>
-    )
-  }
-  
-  export default Greet
+  return <div>Greet</div>
+}
+
+export default Greet

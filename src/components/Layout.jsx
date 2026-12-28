@@ -17,9 +17,9 @@ export default function Layout({ children }) {
       <Suspense fallback={<LayoutLoading />}>
         <Header />
       </Suspense>
-      
+
       {children}
-      
+
       <Suspense fallback={<LayoutLoading />}>
         <Content />
       </Suspense>
